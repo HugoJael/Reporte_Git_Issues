@@ -1,0 +1,19 @@
+\section{Resultados y Discusión}
+Como resultado de la implementación de la metodología descrita, se consolidó un entorno de documentación automatizado y un historial de desarrollo completamente trazable en la plataforma GitHub. 
+
+\subsection{Estructura de la Bitácora de Git Issues}
+Se logró establecer un flujo secuencial para la administración de las secciones del reporte. En la interfaz de GitHub, cada actividad quedó registrada como una tarea independiente con su respectivo identificador numérico, descripción técnica y asignación de responsable, sirviendo como una bitácora de control de cambios transparente. 
+
+% NOTA: Cuando tengas tus capturas de pantalla, puedes descomentar y usar este bloque para meter la imagen de tus Issues de GitHub:
+% \begin{figure}[htbp]
+%     \centering
+%     \includegraphics[width=0.8\textwidth]{ruta_de_tu_captura_issues.png}
+%     \caption{Historial de Git Issues cerrados mediante commits remotos.}
+%     \label{fig:issues}
+% \end{figure}
+
+\subsection{Trazabilidad del Historial de Versiones}
+A través del uso de ramas (\textit{feature branches}) y solicitudes de extracción (\textit{Pull Requests}), se demostró la viabilidad de la arquitectura modular. Cada sección del reporte (\texttt{04-Resumen}, \texttt{05-Introduccion}, \texttt{06-MarcoTeorico}, \texttt{07-Metodologia}) fue integrada a la línea principal de producción (\texttt{main}) de forma limpia, sin generar conflictos de fusión (\textit{merge conflicts}). El uso de palabras clave como \texttt{Closes} en los mensajes de confirmación permitió optimizar la administración del tiempo al automatizar el cierre de las tareas en la nube.
+
+\subsection{Compilación del Documento Maestro Final}
+El resultado tangible es un documento final en formato PDF compilado exitosamente desde el archivo maestro \texttt{main.tex}, el cual unifica dinámicamente el contenido de los archivos secundarios. La tipografía, los índices automáticos y las referencias de formato se procesaron de forma consistente sin requerir intervenciones manuales en la estructura global.
