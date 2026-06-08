@@ -1,0 +1,17 @@
+\section{Metodología}
+Para el desarrollo de esta práctica, se implementó un flujo de trabajo estructurado en ingeniería de software basado en el control de versiones y el procesamiento de documentos modulares. El procedimiento se dividió en las siguientes fases:
+
+\subsection{Configuración del Entorno Local}
+En primer lugar, se procedió con la instalación del motor de tipografía TeX Live de forma local, seleccionando un esquema personalizado optimizado para mitigar el consumo excesivo de espacio en el almacenamiento secundario. Posteriormente, se integró el entorno de desarrollo Visual Studio Code mediante la extensión LaTeX Workshop para automatizar la compilación binaria a formato PDF.
+
+\subsection{Estructuración del Repositorio y Control de Versiones}
+Se inicializó un repositorio local utilizando Git y se estableció un archivo de exclusión \texttt{.gitignore} para evitar el rastreo de archivos auxiliares volátiles (\texttt{.aux}, \texttt{.log}, \texttt{.toc}). El proyecto fue estructurado bajo un enfoque modular, distribuyendo cada sección del reporte en un directorio independiente llamado \texttt{contenido}, los cuales son vinculados dinámicamente mediante el comando \texttt{\textbackslash{}input} dentro de un archivo raíz indexado llamado \texttt{main.tex}.
+
+\subsection{Administración de Tareas mediante Ciclo de Issues}
+Para simular un entorno de desarrollo profesional e individual estructurado, la redacción del reporte se administró secuencialmente mediante la plataforma GitHub:
+\begin{enumerate}
+    \item Se habilitó un registro de tareas mediante la interfaz de \textit{Git Issues}.
+    \item Para cada sección de trabajo, se desprendió una rama independiente (\textit{feature branch}) en el entorno local.
+    \item Al finalizar la edición del archivo correspondiente, los cambios se registraron localmente y se enviaron al servidor remoto.
+    \item La integración hacia la línea principal (\texttt{main}) se ejecutó por medio de una solicitud de extracción (\textit{Pull Request}), automatizando el cierre del ciclo de la tarea con la instrucción \texttt{Closes}.
+\end{enumerate}
